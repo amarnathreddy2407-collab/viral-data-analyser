@@ -1,0 +1,58 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Viral Trend Intelligence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="cyber-overlay"></div>
+    <main class="shell">
+      <header class="frame-header">
+        <div class="brand"><span class="dot"></span> VIRAL TREND ANALYSIS</div>
+        <div class="hud" id="metaSummary">LIVE FEED ACTIVE</div>
+      </header>
+
+      <section class="query-bar">
+        <input id="keywordInput" type="text" placeholder="track a trend signal..." />
+        <select id="platformSelect">
+          <option value="all">ALL PLATFORMS</option>
+          <option value="youtube">YOUTUBE</option>
+          <option value="news">NEWS API</option>
+          <option value="twitter">TWITTER / X</option>
+          <option value="reddit">REDDIT (FREE)</option>
+          <option value="wikipedia">WIKIPEDIA (FREE)</option>
+          <option value="gdelt">GDELT (FREE)</option>
+        </select>
+        <button id="searchBtn">SCAN</button>
+      </section>
+
+      <section class="status-row">
+        <div id="expansionInfo" class="status-chip">Awaiting query expansion...</div>
+        <div id="platformInfo" class="status-chip">Awaiting platform signals...</div>
+      </section>
+
+      <section class="workspace">
+        <aside class="insight-panel" id="detailPanel">
+          <div class="detail-empty">Select a topic from stream to open intelligence panel.</div>
+        </aside>
+
+        <section class="stream-panel">
+          <div class="stream-tabs">
+            <button class="tab-btn active" data-tab="hot">HOT TOPICS</button>
+            <button class="tab-btn" data-tab="related">RELATED TOPICS</button>
+          </div>
+          <div id="hotTopics" class="topic-list active"></div>
+          <div id="relatedTopics" class="topic-list"></div>
+        </section>
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>
